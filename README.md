@@ -1,6 +1,6 @@
 # Nicholas Haswell
 
-Automotive analyst at Black Book working on US light-duty wholesale valuation analytics, applied AI workflows, and data validation. M.S. in Artificial Intelligence at Kennesaw State University, expected May 2027.
+Automotive analyst working on US light-duty wholesale valuation analytics, applied AI workflows, and data validation. M.S. in Artificial Intelligence at Kennesaw State University, expected May 2027.
 
 I focus on the data-to-decision pipeline: framing the business problem, defining rules and validation criteria, building the automation or model, and checking the output before it reaches leadership or clients.
 
